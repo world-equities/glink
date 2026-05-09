@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "home": {
+      "title": "S/4HANA Consulting and SAP Talent | Growth Link Tech Solutions",
+      "description": "We deliver S/4HANA, BTP, and Fiori projects, and place senior SAP people on programs that need them. Practitioner-led."
+    },
+    "about": {
+      "title": "About",
+      "description": "Specialist SAP consulting firm. S/4HANA projects, enterprise architecture, and senior SAP people on demand."
+    },
+    "leadership": {
+      "title": "Leadership",
+      "description": "The SAP people leading our practice. Senior architects, module leads, and a talent partner."
+    },
+    "caseStudies": {
+      "title": "Case Studies",
+      "description": "Anonymised SAP work: S/4HANA conversions, BTP extensions, Fiori rollouts."
+    },
+    "careers": {
+      "title": "Careers",
+      "description": "We hire S/4HANA, ABAP, Fiori, and architect roles when client work is signed. Open positions inside."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Talk to a senior partner about your SAP work. Replies within 24 hours."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "How we handle your data, cookies, and third parties."
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "description": "Terms governing use of this site and our services."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "This page has moved or never existed."
+    }
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "readMore": "Read more",
+    "viewAll": "View all case studies",
+    "discussSimilar": "Discuss a similar project",
+    "backToHome": "Back to home",
+    "contactUs": "Contact us",
+    "allCaseStudies": "All case studies",
+    "lastUpdated": "Last updated",
+    "legal": "Legal",
+    "phone": "+91 98765 43210",
+    "email": "contact@growthlinktech.com",
+    "addressLine1": "Level 4, IT Park, OMR",
+    "addressLine2": "Chennai, Tamil Nadu 600119",
+    "addressLine3": "India",
+    "companyName": "Growth Link Tech Solutions",
+    "companyShort": "Growth Link",
+    "companySuffix": "Tech Solutions",
+    "companyLegal": "Glink TechSol Pvt Ltd. All rights reserved.",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "leadership": "Leadership",
+    "careers": "Careers",
+    "caseStudies": "Case Studies",
+    "contact": "Contact",
+    "bookCall": "Book a Discovery Call",
+    "homeAria": "Growth Link Tech Solutions home",
+    "main": "Main navigation",
+    "mobile": "Mobile navigation",
+    "language": "Language"
+  },
+  "footer": {
+    "tagline": "We deliver SAP projects: S/4HANA, BTP, Fiori, and senior people for client teams.",
+    "company": "Company",
+    "practice": "Practice",
+    "legal": "Legal",
+    "links": {
+      "about": "About",
+      "leadership": "Leadership",
+      "careers": "Careers",
+      "contact": "Contact",
+      "caseStudies": "Case Studies",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "practiceItems": {
+      "s4hana": "S/4HANA Projects",
+      "architecture": "Enterprise Architecture",
+      "abap": "ABAP and Fiori",
+      "btp": "BTP and Integration"
+    },
+    "copyright": "Growth Link Tech Solutions."
+  },
+  "home": {
+    "hero": {
+      "badge": "SAP-Focused Consultancy",
+      "title": "SAP projects, delivered by people who've shipped them.",
+      "subtitle": "We run S/4HANA programs and drop senior SAP people into client teams that need them. No bench, no junior consultants learning on your time.",
+      "ctaPrimary": "Discuss Your Project",
+      "ctaSecondary": "Explore Capabilities",
+      "badge1": "S/4HANA Practitioners",
+      "badge2": "SAP Activate",
+      "badge3": "Senior-Led Delivery",
+      "snapshotEyebrow": "Practice Snapshot",
+      "snapshotGoLives": "S/4HANA Go-Lives",
+      "snapshotOnTime": "On-Time Delivery",
+      "snapshotYears": "Years on SAP",
+      "snapshotSpecialists": "Senior Specialists",
+      "snapshotFooter": "Working on SAP since 2009. Every consultant on your project has shipped enterprise SAP to production."
+    },
+    "trust": {
+      "line": "Working with enterprises in BFSI, manufacturing, healthcare, and telecom."
+    },
+    "capabilities": {
+      "eyebrow": "Core Capabilities",
+      "title": "What we do.",
+      "subtitle": "The technical and functional leadership your SAP work needs.",
+      "items": {
+        "architecture": {
+          "title": "Enterprise Architecture",
+          "body": "System design that lines up with where the business is going. Built to scale."
+        },
+        "s4hana": {
+          "title": "S/4HANA Projects",
+          "body": "Greenfield, brownfield, or selective data transition. We keep downtime low and the move predictable."
+        },
+        "abap": {
+          "title": "ABAP and Fiori",
+          "body": "Custom Fiori apps and ABAP backend work that fits how your teams actually operate."
+        },
+        "btp": {
+          "title": "BTP and Integration",
+          "body": "Cloud-native extensions, SAP Integration Suite, and CPI middleware connecting SAP to the rest of your stack."
+        },
+        "governance": {
+          "title": "Governance and Quality",
+          "body": "Milestone billing, weekly delivery scorecards, partner-level access on every program."
+        },
+        "talent": {
+          "title": "Senior Talent on Demand",
+          "body": "Drop certified SAP specialists into your team for a sprint, a phase, or the full program."
+        }
+      }
+    },
+    "advantage": {
+      "eyebrow": "Why clients pick us",
+      "title": "Senior people, plain reporting, no surprises.",
+      "subtitle": "Most SAP programs slip when strategy and delivery sit on different teams. We hold both.",
+      "bullets": {
+        "b1": "Direct line to senior SAP architects and module leads.",
+        "b2": "No junior consultants learning on your project.",
+        "b3": "We work alongside your business teams, not around them.",
+        "b4": "Milestone billing and weekly status with real numbers."
+      },
+      "stats": {
+        "goLives": { "k": "12+", "v": "S/4HANA Go-Lives" },
+        "onTime": { "k": "94%", "v": "On-Time Delivery" },
+        "years": { "k": "15+", "v": "Years on SAP" },
+        "specialists": { "k": "40+", "v": "Senior Specialists" }
+      }
+    },
+    "industries": {
+      "eyebrow": "Domain Focus",
+      "title": "Industries we work in.",
+      "items": {
+        "bfsi": { "name": "BFSI", "body": "S/4HANA Finance, treasury, and regulatory reporting." },
+        "healthcare": { "name": "Healthcare", "body": "GxP-validated rollouts and pharma supply chain on SAP MM and EWM." },
+        "manufacturing": { "name": "Manufacturing", "body": "PP and QM, MES integration, Industry 4.0 work." },
+        "telecom": { "name": "Media and Telecom", "body": "FICA billing, SAP BRIM, and convergent revenue management." }
+      }
+    },
+    "engagement": {
+      "eyebrow": "Engagement Model",
+      "title": "How we work with you.",
+      "subtitle": "Either we own the program end to end, or we drop senior people into the team you already have.",
+      "models": {
+        "delivery": {
+          "title": "Full Program Delivery",
+          "body": "Cross-functional team led by an architect who owns the outcome from scoping to go-live.",
+          "bullets": {
+            "b1": "End-to-end milestone management",
+            "b2": "Turnkey solution architecture",
+            "b3": "Defined ROI and quality targets"
+          }
+        },
+        "talent": {
+          "title": "Senior People on Your Team",
+          "body": "Drop certified SAP specialists into your existing project to lift capability fast.",
+          "bullets": {
+            "b1": "Quick scale-up for a phase or sprint",
+            "b2": "Niche module specialists",
+            "b3": "Fits in with how your team works"
+          }
+        }
+      }
+    },
+    "caseStudiesPreview": {
+      "eyebrow": "Selected Work",
+      "title": "Outcomes, not slideware.",
+      "subtitle": "Anonymised snapshots of recent SAP programs."
+    },
+    "cta": {
+      "eyebrow": "Start a Conversation",
+      "title": "Let's talk about your SAP roadmap.",
+      "subtitle": "We'll read your brief, suggest a sensible approach, and tell you who'd run it.",
+      "directLine": "Direct Line",
+      "emailLabel": "Email"
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "About",
+      "title": "An SAP firm, built by SAP people.",
+      "subtitle": "Specialist consultancy: S/4HANA programs, enterprise architecture, and senior people for client teams that need them."
+    },
+    "who": {
+      "eyebrow": "Who we are",
+      "title": "SAP work, done by SAP practitioners.",
+      "p1": "We've been working on SAP since 2009. Growth Link was started to fix something that kept happening on big programs: the people writing the strategy weren't the people doing the work.",
+      "p2": "Our team sits between deep technical work (ABAP, Fiori, UI5, BTP, SAP Integration Suite, S/4HANA) and proper delivery governance using SAP Activate. Every program is led by someone who's actually shipped one.",
+      "p3": "We don't keep a bench of generalists. We pull together cross-functional teams of certified specialists (MM, SD, FI/CO, PP, EWM, TM) sized for what your project needs.",
+      "cards": {
+        "activate": {
+          "title": "SAP Activate",
+          "body": "Every project follows SAP Activate (Discover, Prepare, Explore, Realize, Deploy). Predictable structure, predictable outcomes."
+        },
+        "specialists": {
+          "title": "Module Specialists",
+          "body": "Certified people across FI/CO, MM, SD, PP, EWM, TM, SuccessFactors, and SAP BTP."
+        }
+      }
+    },
+    "edge": {
+      "eyebrow": "What's different",
+      "title": "Why teams keep working with us.",
+      "subtitle": "The market has plenty of large firms and body-shop staffing. We sit somewhere else: senior-led, accountable, lean.",
+      "items": {
+        "practitioner": {
+          "title": "Practitioner-Led Teams",
+          "body": "Every team has a lead consultant who's configured, built, and gone live on enterprise SAP. Not just managed plans."
+        },
+        "noBench": {
+          "title": "No Bench, No Bloat",
+          "body": "We assemble project-specific teams from a vetted network of senior people. You pay for work, not overhead."
+        },
+        "hybrid": {
+          "title": "Flexible Engagement",
+          "body": "Take us as a full delivery partner, or borrow one Basis specialist for a weekend cutover. We flex."
+        },
+        "s4hana": {
+          "title": "S/4HANA Depth",
+          "body": "Greenfield, brownfield, and selective data transition. We've moved ECC 6.0 to S/4HANA 2023 across several industries."
+        },
+        "btp": {
+          "title": "BTP and Integration Focus",
+          "body": "Cloud-native extensions, SAP Integration Suite flows, and CPI middleware connecting SAP to the rest of your landscape."
+        },
+        "governance": {
+          "title": "Plain Governance",
+          "body": "Milestone billing, weekly delivery scorecards, direct partner-level access. No account managers in the way."
+        }
+      }
+    },
+    "industries": {
+      "eyebrow": "Domain Focus",
+      "title": "Industries we work in.",
+      "items": {
+        "bfsi": {
+          "name": "Banking and Finance",
+          "body": "SAP S/4HANA Finance, IFRS 17, real-time treasury, and regulatory reporting."
+        },
+        "healthcare": {
+          "name": "Healthcare",
+          "body": "Patient data governance on SAP, pharma supply chain on MM and EWM, GxP-validated rollouts."
+        },
+        "manufacturing": {
+          "name": "Manufacturing",
+          "body": "SAP PP and QM, MES integration, predictive maintenance via SAP Asset Manager, Industry 4.0 work."
+        },
+        "telecom": {
+          "name": "Media and Telecom",
+          "body": "High-volume FICA billing, SAP BRIM, convergent mediation, subscriber lifecycle work."
+        }
+      }
+    },
+    "cta": {
+      "title": "Want to talk?",
+      "subtitle": "Tell us what you're trying to do with SAP. We'll come back with a sensible plan and the people to run it.",
+      "button": "Get in Touch"
+    }
+  },
+  "leadership": {
+    "hero": {
+      "eyebrow": "Leadership",
+      "title": "The people behind the practice.",
+      "subtitle": "Practitioners first, partners second. Every project is anchored by someone who has shipped enterprise SAP."
+    },
+    "section": {
+      "eyebrow": "Senior Team",
+      "title": "Practitioners running the practice."
+    },
+    "leaders": {
+      "ravi": {
+        "name": "Ravi Kumar",
+        "role": "Managing Partner",
+        "bio": "Two decades on SAP programs across BFSI and manufacturing. Focused on senior-led delivery.",
+        "certs": ["SAP Activate", "S/4HANA"]
+      },
+      "anita": {
+        "name": "Anita Sharma",
+        "role": "Head of S/4HANA Practice",
+        "bio": "Long-time FI/CO architect. Specialises in brownfield conversions and group reporting on S/4HANA.",
+        "certs": ["S/4HANA Finance", "Group Reporting"]
+      },
+      "vikram": {
+        "name": "Vikram Iyer",
+        "role": "Solution Architecture Lead",
+        "bio": "Cross-module architect for greenfield programs, BTP extensions, and SAP Integration Suite.",
+        "certs": ["Enterprise Architect", "BTP"]
+      },
+      "priya": {
+        "name": "Priya Menon",
+        "role": "Head of Talent",
+        "bio": "Builds curated networks of certified SAP specialists and watches the cultural fit on every project.",
+        "certs": ["Talent Strategy"]
+      }
+    },
+    "linkedinAria": "{name} on LinkedIn"
+  },
+  "caseStudies": {
+    "hero": {
+      "eyebrow": "Case Studies",
+      "title": "Outcomes, not slideware.",
+      "subtitle": "Snapshots of recent SAP programs. Names anonymised, numbers real."
+    },
+    "section": {
+      "eyebrow": "Selected Work",
+      "title": "Recent projects."
+    },
+    "metricLabel": "Key metric",
+    "items": {
+      "ecc-to-s4hana-9-months": {
+        "industry": "Manufacturing",
+        "headline": "Brownfield ECC to S/4HANA in 9 months",
+        "summary": "Compressed conversion for a global manufacturer with 12 plants in 4 countries. Selective data transition, no plant downtime.",
+        "metric": "0 unplanned downtime",
+        "body": [
+          "The client ran a 15-year-old SAP ECC 6.0 landscape across 12 plants. The board wanted S/4HANA inside one fiscal year and zero production disruption.",
+          "We ran a selective data transition: a parallel S/4HANA stack, integration with the legacy interfaces in flight, and a phased plant cutover. Master data was harmonised on the way; custom code was remediated against the SAP S/4HANA simplification list.",
+          "Final cutover finished across all 12 plants in 9 months. Zero unplanned downtime, and a 22% reduction in month-end close on the new ledger."
+        ]
+      },
+      "btp-extension-suite": {
+        "industry": "BFSI",
+        "headline": "BTP extension suite for treasury",
+        "summary": "Cloud-native extensions and SAP Integration Suite flows replacing 14 legacy interfaces in a regional bank.",
+        "metric": "62% lower TCO",
+        "body": [
+          "The treasury team had 14 brittle point-to-point interfaces between SAP and counterparty risk. Most of the team's bandwidth went into keeping them alive.",
+          "We designed a BTP extension layer with SAP Integration Suite, Event Mesh, and CAP services. Custom Fiori apps replaced four legacy front-ends.",
+          "Total cost of ownership across the platform dropped 62% in the first 12 months. Mean integration incident time fell from 4 hours to under 20 minutes."
+        ]
+      },
+      "fiori-rollout-healthcare": {
+        "industry": "Healthcare",
+        "headline": "Fiori rollout for pharma quality ops",
+        "summary": "Custom Fiori apps for batch release and deviation handling, validated under GxP, for a top-10 pharma manufacturer.",
+        "metric": "3.5x faster batch release",
+        "body": [
+          "Quality ran on SAP GUI transactions and paper deviation tracking. Batch release cycle times were going the wrong way.",
+          "We built Fiori Elements and Freestyle apps backed by CDS views and OData services. The deployment pipeline on SAP BTP was GxP-validated.",
+          "Batch release cycle time improved 3.5 times, with full audit traceability and integration to SAP QM and EWM."
+        ]
+      }
+    }
+  },
+  "careers": {
+    "hero": {
+      "eyebrow": "Careers",
+      "title": "Build what matters.",
+      "subtitle": "We're looking for SAP people who want to do the work, not write the deck. S/4HANA, ABAP, Fiori, architecture: come talk.",
+      "hireNote": "We hire when projects are signed. Every role below maps to active or imminent client work."
+    },
+    "benefits": {
+      "eyebrow": "Why Growth Link",
+      "title": "What you get here.",
+      "subtitle": "No fluff and no pyramid staffing. You work on real SAP projects with experienced peers, and your skills grow because the work does.",
+      "items": {
+        "real": {
+          "title": "Real Project Work",
+          "body": "S/4HANA conversions, BTP extensions, Fiori app builds. You configure systems and write code, not status decks."
+        },
+        "cert": {
+          "title": "Certification Support",
+          "body": "We pay for SAP certifications and give you study time. Stay current on S/4HANA 2023, BTP, and Fiori."
+        },
+        "peers": {
+          "title": "Senior-Level Peers",
+          "body": "Work with architects and module leads with 10 to 20 years on SAP. Mentorship is part of the job."
+        }
+      }
+    },
+    "openings": {
+      "eyebrow": "Open Positions",
+      "title": "Current openings.",
+      "subtitle": "Each role maps to client work that's signed or about to be."
+    },
+    "apply": "Apply",
+    "requirementsLabel": "Key Requirements",
+    "noRole": {
+      "title": "Don't see your role?",
+      "subtitle": "We're always open to talking with strong SAP people. Send your resume and a short note on your modules and project history.",
+      "button": "Submit Your Resume"
+    },
+    "modal": {
+      "applyFor": "Apply for",
+      "fullName": "Full Name",
+      "email": "Email",
+      "phone": "Phone",
+      "linkedin": "LinkedIn URL",
+      "noticePeriod": "Notice Period",
+      "selectPlaceholder": "Select…",
+      "noticeImmediate": "Immediate",
+      "notice15": "15 days",
+      "notice30": "30 days",
+      "notice60": "60 days",
+      "notice90": "90 days",
+      "resume": "Resume (PDF, max 5MB)",
+      "coverNote": "Cover Note",
+      "cancel": "Cancel",
+      "submit": "Submit Application",
+      "submitting": "Submitting…",
+      "closeAria": "Close application form",
+      "successToast": "Application submitted. We'll be in touch.",
+      "errorToast": "Submission failed. Please try again.",
+      "errors": {
+        "fullName": "Full name required",
+        "email": "Valid email required",
+        "phone": "Valid phone required",
+        "linkedin": "Provide a valid LinkedIn URL",
+        "noticePeriod": "Select a notice period",
+        "coverNote": "Add a brief cover note (20+ chars)",
+        "resumeRequired": "Resume PDF required",
+        "resumePdf": "PDF only",
+        "resumeSize": "Max 5MB"
+      }
+    },
+    "roles": {
+      "ficoConsultant": {
+        "title": "Senior SAP S/4HANA Functional Consultant (FI/CO)",
+        "type": "Full-time. Remote or hybrid.",
+        "location": "Remote",
+        "description": "Lead blueprint workshops and configuration on S/4HANA Finance projects. You'll own FI/CO from chart of accounts and profit centre hierarchies through asset accounting and month-end close.",
+        "requirements": [
+          "6+ years of hands-on SAP FI/CO configuration experience",
+          "At least 2 full-cycle S/4HANA Finance implementations",
+          "Experience with SAP Activate methodology (Explore through Deploy)",
+          "Strong knowledge of New GL, ACDOCA universal journal, and group reporting",
+          "SAP S/4HANA Finance certification preferred"
+        ]
+      },
+      "abapDev": {
+        "title": "SAP ABAP / Fiori Developer",
+        "type": "Full-time. Remote or hybrid.",
+        "location": "Remote",
+        "description": "Build custom Fiori apps, CDS views, OData services, and ABAP enhancements on S/4HANA. Work with functional consultants to turn business needs into clean, maintainable code.",
+        "requirements": [
+          "4+ years of ABAP development including ABAP on HANA (CDS, AMDP)",
+          "Hands-on experience with SAP Fiori Elements, SAPUI5, and Freestyle apps",
+          "Proficiency in OData service creation and RAP (RESTful ABAP Programming)",
+          "Familiarity with SAP BTP, Cloud Foundry, and CI/CD pipelines for SAP",
+          "Experience with SAP Gateway and integration via RFC/BAPI/IDoc"
+        ]
+      },
+      "mmSdConsultant": {
+        "title": "SAP MM/SD Functional Consultant",
+        "type": "Full-time. Onsite (Chennai) or hybrid.",
+        "location": "Chennai, IN",
+        "description": "Configure and tune procurement (MM) and order-to-cash (SD) on S/4HANA. Run Fit-to-Standard workshops, handle data migration, and support integration testing and cutover.",
+        "requirements": [
+          "5+ years of SAP MM and/or SD module experience",
+          "At least 1 S/4HANA implementation or conversion (brownfield/greenfield)",
+          "Strong understanding of SAP S/4HANA Sourcing & Procurement or Sales",
+          "Experience with output management (Adobe Forms / BRF+)",
+          "Working knowledge of SAP Integration Suite or PI/PO middleware"
+        ]
+      },
+      "architect": {
+        "title": "SAP Solution Architect",
+        "type": "Full-time. Remote.",
+        "location": "Remote",
+        "description": "Set the solution architecture for complex SAP transformation programs. Own the technical blueprint, run architecture review boards, and keep the business design and the S/4HANA landscape aligned.",
+        "requirements": [
+          "10+ years in SAP with at least 3 as a solution/enterprise architect",
+          "Deep cross-module knowledge (minimum 3 of: FI/CO, MM, SD, PP, EWM, TM)",
+          "Proven experience leading S/4HANA greenfield or selective data transition programs",
+          "Expertise in SAP Integration Suite, Event Mesh, and BTP architecture patterns",
+          "Strong stakeholder management. Comfortable presenting to C-level sponsors"
+        ]
+      }
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "Start a conversation.",
+      "subtitle": "Tell us about your SAP work. A senior partner will read it and reply within 24 hours."
+    },
+    "directComm": {
+      "title": "Talk to a partner.",
+      "body": "Every inquiry goes straight to a senior partner. You'll get a real reply, not an automated funnel."
+    },
+    "callUs": "Call Us",
+    "emailUs": "Email Us",
+    "office": "Office",
+    "sendMessage": "Send a message"
+  },
+  "contactForm": {
+    "fullName": "Full Name",
+    "phone": "Phone Number",
+    "email": "Email Address",
+    "subject": "Subject",
+    "message": "Message",
+    "submit": "Submit Request",
+    "submitting": "Sending…",
+    "successToast": "Message received. We'll reply within 24 hours.",
+    "errorToast": "Something went wrong. Please try again.",
+    "errors": {
+      "name": "Please enter your full name",
+      "phone": "Please enter a valid phone number",
+      "email": "Please enter a valid email",
+      "subject": "Subject is required",
+      "message": "Please write a few sentences"
+    }
+  },
+  "legal": {
+    "eyebrow": "Legal",
+    "privacy": {
+      "title": "Privacy Policy",
+      "sections": {
+        "data": {
+          "h": "Data Collection",
+          "p": "We collect what you submit through our forms (name, email, phone, message). For careers, we also process the resume and supporting files you choose to send."
+        },
+        "cookies": {
+          "h": "Cookies",
+          "p": "We use a small set of first-party cookies for sessions and essential analytics. We don't use cross-site tracking cookies."
+        },
+        "thirdParties": {
+          "h": "Third Parties",
+          "p": "We may share submitted data with vetted infrastructure providers (email delivery, file storage) only to operate our services. We don't sell personal data."
+        },
+        "contact": {
+          "h": "Contact",
+          "p": "For privacy questions or data deletion requests, write to contact@growthlinktech.com."
+        },
+        "law": {
+          "h": "Governing Law",
+          "p": "This policy is governed by the laws of India and the courts at Chennai, Tamil Nadu."
+        }
+      }
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "sections": {
+        "data": {
+          "h": "Data Collection",
+          "p": "By using this site or working with us, you agree we may collect what you submit through our forms only to respond to your request and deliver contracted services."
+        },
+        "cookies": {
+          "h": "Cookies",
+          "p": "Continued use of this site implies consent to essential first-party cookies needed for the site to work."
+        },
+        "thirdParties": {
+          "h": "Third Parties",
+          "p": "We use reputable subprocessors for hosting, email, and analytics. They are bound by appropriate data-protection terms."
+        },
+        "contact": {
+          "h": "Contact",
+          "p": "Questions about these terms can go to contact@growthlinktech.com."
+        },
+        "law": {
+          "h": "Governing Law",
+          "p": "These terms are governed by the laws of India. Disputes fall under the exclusive jurisdiction of the courts at Chennai, Tamil Nadu."
+        }
+      }
+    }
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page not found.",
+    "body": "This page has moved or never existed. Try one of the links below."
+  }
+}

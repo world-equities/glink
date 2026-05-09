@@ -1,0 +1,597 @@
+{
+  "metadata": {
+    "home": {
+      "title": "S/4HANA-Beratung und SAP-Spezialisten | Growth Link Tech Solutions",
+      "description": "Wir setzen S/4HANA-, BTP- und Fiori-Projekte um und stellen Ihrem Team erfahrene SAP-Berater zur Seite. Aus der Praxis."
+    },
+    "about": {
+      "title": "Über uns",
+      "description": "Spezialisierte SAP-Beratung. S/4HANA-Programme, Enterprise-Architektur und erfahrene SAP-Berater für Ihr Team."
+    },
+    "leadership": {
+      "title": "Führungsteam",
+      "description": "Die SAP-Praktiker hinter unserer Beratung. Erfahrene Architekten, Modulleitungen und Talent-Partner."
+    },
+    "caseStudies": {
+      "title": "Referenzen",
+      "description": "Anonymisierte Projekte: S/4HANA-Migrationen, BTP-Erweiterungen und Fiori-Rollouts."
+    },
+    "careers": {
+      "title": "Karriere",
+      "description": "Wir suchen Berater für S/4HANA, ABAP, Fiori und Architektur. Aktuelle Stellen sind unten aufgeführt."
+    },
+    "contact": {
+      "title": "Kontakt",
+      "description": "Sprechen Sie direkt mit einem Senior Partner über Ihr SAP-Vorhaben. Antwort innerhalb von 24 Stunden."
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "description": "Wie wir mit Ihren Daten, Cookies und Drittanbietern umgehen."
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "description": "Bedingungen für die Nutzung dieser Website und unserer Leistungen."
+    },
+    "notFound": {
+      "title": "Seite nicht gefunden",
+      "description": "Diese Seite wurde verschoben oder existierte nie."
+    }
+  },
+  "common": {
+    "skipToContent": "Zum Inhalt springen",
+    "readMore": "Mehr lesen",
+    "viewAll": "Alle Referenzen ansehen",
+    "discussSimilar": "Ähnliches Projekt besprechen",
+    "backToHome": "Zur Startseite",
+    "contactUs": "Kontakt aufnehmen",
+    "allCaseStudies": "Alle Referenzen",
+    "lastUpdated": "Stand",
+    "legal": "Rechtliches",
+    "phone": "+91 98765 43210",
+    "email": "contact@growthlinktech.com",
+    "addressLine1": "Level 4, IT Park, OMR",
+    "addressLine2": "Chennai, Tamil Nadu 600119",
+    "addressLine3": "Indien",
+    "companyName": "Growth Link Tech Solutions",
+    "companyShort": "Growth Link",
+    "companySuffix": "Tech Solutions",
+    "companyLegal": "Glink TechSol Pvt Ltd. Alle Rechte vorbehalten.",
+    "menuOpen": "Menü öffnen",
+    "menuClose": "Menü schließen"
+  },
+  "nav": {
+    "home": "Start",
+    "about": "Über uns",
+    "leadership": "Führungsteam",
+    "careers": "Karriere",
+    "caseStudies": "Referenzen",
+    "contact": "Kontakt",
+    "bookCall": "Erstgespräch buchen",
+    "homeAria": "Growth Link Tech Solutions Startseite",
+    "main": "Hauptnavigation",
+    "mobile": "Mobile Navigation",
+    "language": "Sprache"
+  },
+  "footer": {
+    "tagline": "Wir setzen SAP-Projekte um: S/4HANA, BTP, Fiori und erfahrene Berater für Ihr Team.",
+    "company": "Unternehmen",
+    "practice": "Leistungen",
+    "legal": "Rechtliches",
+    "links": {
+      "about": "Über uns",
+      "leadership": "Führungsteam",
+      "careers": "Karriere",
+      "contact": "Kontakt",
+      "caseStudies": "Referenzen",
+      "privacy": "Datenschutz",
+      "terms": "Nutzungsbedingungen"
+    },
+    "practiceItems": {
+      "s4hana": "S/4HANA-Projekte",
+      "architecture": "Enterprise-Architektur",
+      "abap": "ABAP und Fiori",
+      "btp": "BTP und Integration"
+    },
+    "copyright": "Growth Link Tech Solutions."
+  },
+  "home": {
+    "hero": {
+      "badge": "SAP-fokussierte Beratung",
+      "title": "SAP-Projekte, umgesetzt von Praktikern.",
+      "subtitle": "Wir leiten S/4HANA-Programme und stellen Ihrem Projekt erfahrene SAP-Berater zur Seite. Keine Bench, keine Junior-Berater, die auf Ihre Kosten lernen.",
+      "ctaPrimary": "Projekt besprechen",
+      "ctaSecondary": "Leistungen ansehen",
+      "badge1": "S/4HANA-Praktiker",
+      "badge2": "SAP Activate",
+      "badge3": "Senior-geführte Umsetzung",
+      "snapshotEyebrow": "Praxis im Überblick",
+      "snapshotGoLives": "S/4HANA Go-Lives",
+      "snapshotOnTime": "Termintreue",
+      "snapshotYears": "Jahre SAP-Erfahrung",
+      "snapshotSpecialists": "Senior-Spezialisten",
+      "snapshotFooter": "Wir arbeiten seit 2009 mit SAP. Jeder Berater im Projekt hat Enterprise-SAP produktiv gesetzt."
+    },
+    "trust": {
+      "line": "Wir arbeiten mit Unternehmen aus BFSI, Industrie, Healthcare und Telekommunikation."
+    },
+    "capabilities": {
+      "eyebrow": "Kernleistungen",
+      "title": "Was wir tun.",
+      "subtitle": "Die fachliche und technische Führung, die Ihr SAP-Vorhaben braucht.",
+      "items": {
+        "architecture": {
+          "title": "Enterprise-Architektur",
+          "body": "Systemdesign, das zu Ihren Geschäftszielen passt. Auf Wachstum ausgelegt."
+        },
+        "s4hana": {
+          "title": "S/4HANA-Projekte",
+          "body": "Greenfield, Brownfield oder Selective Data Transition. Wir halten Ausfallzeiten gering und den Übergang planbar."
+        },
+        "abap": {
+          "title": "ABAP und Fiori",
+          "body": "Eigene Fiori-Apps und ABAP-Backend-Entwicklung, abgestimmt auf Ihre Arbeitsabläufe."
+        },
+        "btp": {
+          "title": "BTP und Integration",
+          "body": "Cloud-native Erweiterungen, SAP Integration Suite und CPI-Middleware. SAP verbunden mit Ihrem übrigen Stack."
+        },
+        "governance": {
+          "title": "Steuerung und Qualität",
+          "body": "Meilensteinabrechnung, wöchentliche Delivery-Scorecards, Zugang auf Partnerebene in jedem Programm."
+        },
+        "talent": {
+          "title": "Senior-Berater nach Bedarf",
+          "body": "Wir stellen Ihrem Team zertifizierte SAP-Spezialisten zur Seite. Für einen Sprint, eine Phase oder das gesamte Programm."
+        }
+      }
+    },
+    "advantage": {
+      "eyebrow": "Warum Kunden uns wählen",
+      "title": "Erfahrene Berater, klare Berichte, keine Überraschungen.",
+      "subtitle": "SAP-Programme geraten meist ins Stocken, wenn Strategie und Umsetzung in unterschiedlichen Händen liegen. Bei uns sind sie es nicht.",
+      "bullets": {
+        "b1": "Direkter Draht zu Senior-SAP-Architekten und Modulleitungen.",
+        "b2": "Keine Junior-Berater, die auf Ihre Kosten lernen.",
+        "b3": "Wir arbeiten mit Ihren Fachbereichen, nicht an ihnen vorbei.",
+        "b4": "Meilensteinabrechnung und wöchentliche Statusberichte mit echten Zahlen."
+      },
+      "stats": {
+        "goLives": { "k": "12+", "v": "S/4HANA Go-Lives" },
+        "onTime": { "k": "94 %", "v": "Termintreue" },
+        "years": { "k": "15+", "v": "Jahre SAP-Erfahrung" },
+        "specialists": { "k": "40+", "v": "Senior-Spezialisten" }
+      }
+    },
+    "industries": {
+      "eyebrow": "Branchenfokus",
+      "title": "Branchen, in denen wir arbeiten.",
+      "items": {
+        "bfsi": { "name": "BFSI", "body": "S/4HANA Finance, Treasury und regulatorisches Reporting." },
+        "healthcare": { "name": "Healthcare", "body": "GxP-validierte Rollouts und Pharma-Lieferkette auf SAP MM und EWM." },
+        "manufacturing": { "name": "Industrie", "body": "PP und QM, MES-Anbindung, Industrie 4.0." },
+        "telecom": { "name": "Medien und Telekommunikation", "body": "FICA-Billing, SAP BRIM und konvergentes Revenue Management." }
+      }
+    },
+    "engagement": {
+      "eyebrow": "Zusammenarbeitsmodell",
+      "title": "Wie wir mit Ihnen arbeiten.",
+      "subtitle": "Wir übernehmen das Programm von A bis Z, oder wir stellen Ihrem bestehenden Team Senior-Berater zur Seite.",
+      "models": {
+        "delivery": {
+          "title": "Komplette Programmumsetzung",
+          "body": "Cross-funktionales Team unter Leitung eines Architekten, der das Ergebnis vom Scoping bis zum Go-Live verantwortet.",
+          "bullets": {
+            "b1": "Ende-zu-Ende-Meilensteinmanagement",
+            "b2": "Schlüsselfertige Lösungsarchitektur",
+            "b3": "Definierte ROI- und Qualitätsziele"
+          }
+        },
+        "talent": {
+          "title": "Senior-Berater in Ihrem Team",
+          "body": "Zertifizierte SAP-Spezialisten ergänzen Ihr Projektteam und heben die Leistungsfähigkeit schnell an.",
+          "bullets": {
+            "b1": "Schnelle Skalierung für eine Phase oder einen Sprint",
+            "b2": "Spezialisten für Nischenmodule",
+            "b3": "Fügt sich in Ihre Arbeitsweise ein"
+          }
+        }
+      }
+    },
+    "caseStudiesPreview": {
+      "eyebrow": "Ausgewählte Projekte",
+      "title": "Ergebnisse statt Folien.",
+      "subtitle": "Anonymisierte Einblicke in aktuelle SAP-Programme."
+    },
+    "cta": {
+      "eyebrow": "Gespräch starten",
+      "title": "Reden wir über Ihre SAP-Roadmap.",
+      "subtitle": "Wir lesen Ihren Auftrag, schlagen einen tragfähigen Ansatz vor und sagen Ihnen, wer ihn umsetzt.",
+      "directLine": "Direkter Draht",
+      "emailLabel": "E-Mail"
+    }
+  },
+  "about": {
+    "hero": {
+      "eyebrow": "Über uns",
+      "title": "Eine SAP-Beratung, von SAP-Praktikern aufgebaut.",
+      "subtitle": "Spezialisierte Beratung: S/4HANA-Programme, Enterprise-Architektur und Senior-Berater für Projekte, die diese Erfahrung brauchen."
+    },
+    "who": {
+      "eyebrow": "Wer wir sind",
+      "title": "SAP-Arbeit, gemacht von SAP-Praktikern.",
+      "p1": "Wir arbeiten seit 2009 mit SAP. Growth Link wurde gegründet, um ein wiederkehrendes Problem in großen Programmen zu lösen: die Menschen, die die Strategie schreiben, sind selten die, die die Arbeit machen.",
+      "p2": "Unser Team verbindet tiefe technische Arbeit (ABAP, Fiori, UI5, BTP, SAP Integration Suite, S/4HANA) mit sauberer Delivery-Steuerung nach SAP Activate. Jedes Programm wird von jemandem geleitet, der selbst eines produktiv gesetzt hat.",
+      "p3": "Wir halten keine Bench mit Generalisten vor. Wir stellen cross-funktionale Teams aus zertifizierten Spezialisten zusammen (MM, SD, FI/CO, PP, EWM, TM), passend zum Umfang Ihres Projekts.",
+      "cards": {
+        "activate": {
+          "title": "SAP Activate",
+          "body": "Jedes Projekt folgt SAP Activate (Discover, Prepare, Explore, Realize, Deploy). Klare Struktur, planbare Ergebnisse."
+        },
+        "specialists": {
+          "title": "Modulspezialisten",
+          "body": "Zertifizierte Berater für FI/CO, MM, SD, PP, EWM, TM, SuccessFactors und SAP BTP."
+        }
+      }
+    },
+    "edge": {
+      "eyebrow": "Was uns unterscheidet",
+      "title": "Warum Teams mit uns weiterarbeiten.",
+      "subtitle": "Der Markt hat genug große Häuser und Bodyshop-Anbieter. Wir liegen woanders: senior-geführt, verantwortlich, schlank.",
+      "items": {
+        "practitioner": {
+          "title": "Teams aus Praktikern",
+          "body": "In jedem Team führt ein Berater, der Enterprise-SAP konfiguriert, gebaut und produktiv gesetzt hat. Nicht nur Pläne verwaltet."
+        },
+        "noBench": {
+          "title": "Keine Bench, kein Overhead",
+          "body": "Wir stellen projektspezifische Teams aus einem geprüften Netzwerk Senior-Berater zusammen. Sie zahlen für Arbeit, nicht für Verwaltung."
+        },
+        "hybrid": {
+          "title": "Flexible Zusammenarbeit",
+          "body": "Komplette Umsetzungspartner oder ein Basis-Spezialist für eine Wochenend-Migration. Beides geht."
+        },
+        "s4hana": {
+          "title": "S/4HANA-Tiefe",
+          "body": "Greenfield, Brownfield und Selective Data Transition. Wir haben ECC 6.0 in mehreren Branchen auf S/4HANA 2023 gehoben."
+        },
+        "btp": {
+          "title": "Fokus auf BTP und Integration",
+          "body": "Cloud-native Erweiterungen, SAP Integration Suite und CPI-Middleware verbinden SAP mit Ihrer übrigen Landschaft."
+        },
+        "governance": {
+          "title": "Klare Steuerung",
+          "body": "Meilensteinabrechnung, wöchentliche Scorecards, direkter Zugang auf Partnerebene. Keine Account-Manager im Weg."
+        }
+      }
+    },
+    "industries": {
+      "eyebrow": "Branchenfokus",
+      "title": "Branchen, in denen wir arbeiten.",
+      "items": {
+        "bfsi": {
+          "name": "Banken und Finanzdienstleister",
+          "body": "SAP S/4HANA Finance, IFRS 17, Treasury in Echtzeit und regulatorisches Reporting."
+        },
+        "healthcare": {
+          "name": "Healthcare",
+          "body": "Patientendaten-Governance auf SAP, Pharma-Lieferkette auf MM und EWM, GxP-validierte Rollouts."
+        },
+        "manufacturing": {
+          "name": "Industrie",
+          "body": "SAP PP und QM, MES-Anbindung, Predictive Maintenance mit SAP Asset Manager, Industrie 4.0."
+        },
+        "telecom": {
+          "name": "Medien und Telekommunikation",
+          "body": "Hochvolumiges FICA-Billing, SAP BRIM, konvergente Mediation und Subscriber-Lifecycle."
+        }
+      }
+    },
+    "cta": {
+      "title": "Sprechen wir darüber.",
+      "subtitle": "Sagen Sie uns, was Sie mit SAP erreichen wollen. Wir antworten mit einem tragfähigen Plan und den Leuten, die ihn umsetzen.",
+      "button": "Kontakt aufnehmen"
+    }
+  },
+  "leadership": {
+    "hero": {
+      "eyebrow": "Führungsteam",
+      "title": "Die Menschen hinter der Beratung.",
+      "subtitle": "Praktiker zuerst, Partner danach. Jedes Projekt hat einen Anker: jemanden, der Enterprise-SAP produktiv gesetzt hat."
+    },
+    "section": {
+      "eyebrow": "Senior-Team",
+      "title": "Praktiker führen die Beratung."
+    },
+    "leaders": {
+      "ravi": {
+        "name": "Ravi Kumar",
+        "role": "Managing Partner",
+        "bio": "Zwei Jahrzehnte SAP-Programme in BFSI und Industrie. Fokus auf senior-geführte Umsetzung.",
+        "certs": ["SAP Activate", "S/4HANA"]
+      },
+      "anita": {
+        "name": "Anita Sharma",
+        "role": "Leitung S/4HANA-Praxis",
+        "bio": "Erfahrene FI/CO-Architektin. Spezialisiert auf Brownfield-Migrationen und Group Reporting auf S/4HANA.",
+        "certs": ["S/4HANA Finance", "Group Reporting"]
+      },
+      "vikram": {
+        "name": "Vikram Iyer",
+        "role": "Leitung Lösungsarchitektur",
+        "bio": "Cross-Modul-Architekt für Greenfield-Programme, BTP-Erweiterungen und SAP Integration Suite.",
+        "certs": ["Enterprise Architect", "BTP"]
+      },
+      "priya": {
+        "name": "Priya Menon",
+        "role": "Leitung Talent",
+        "bio": "Baut geprüfte Netzwerke zertifizierter SAP-Spezialisten auf und achtet in jedem Projekt auf den kulturellen Fit.",
+        "certs": ["Talent-Strategie"]
+      }
+    },
+    "linkedinAria": "{name} auf LinkedIn"
+  },
+  "caseStudies": {
+    "hero": {
+      "eyebrow": "Referenzen",
+      "title": "Ergebnisse statt Folien.",
+      "subtitle": "Einblicke in aktuelle SAP-Programme. Namen anonymisiert, Zahlen echt."
+    },
+    "section": {
+      "eyebrow": "Ausgewählte Projekte",
+      "title": "Aktuelle Projekte."
+    },
+    "metricLabel": "Kennzahl",
+    "items": {
+      "ecc-to-s4hana-9-months": {
+        "industry": "Industrie",
+        "headline": "Brownfield ECC auf S/4HANA in 9 Monaten",
+        "summary": "Verdichtete Migration für einen globalen Hersteller mit 12 Werken in 4 Ländern. Selective Data Transition, kein Werksstillstand.",
+        "metric": "0 ungeplante Ausfallzeit",
+        "body": [
+          "Der Kunde betrieb eine 15 Jahre alte SAP-ECC-6.0-Landschaft über 12 Werke. Der Vorstand wollte S/4HANA innerhalb eines Geschäftsjahres und null Produktionsstörungen.",
+          "Wir haben eine Selective Data Transition umgesetzt: ein paralleler S/4HANA-Stack, Anbindung der Altsysteme im laufenden Betrieb und ein Werkscutover in Wellen. Stammdaten wurden im Übergang harmonisiert; eigene Programme wurden gegen die SAP-S/4HANA-Simplification-List bereinigt.",
+          "Der Cutover war nach 9 Monaten in allen 12 Werken abgeschlossen. Null ungeplante Ausfallzeit und 22 % schnellerer Monatsabschluss im neuen Hauptbuch."
+        ]
+      },
+      "btp-extension-suite": {
+        "industry": "BFSI",
+        "headline": "BTP-Erweiterungen für Treasury",
+        "summary": "Cloud-native Erweiterungen und SAP Integration Suite ersetzen 14 Altschnittstellen in einer Regionalbank.",
+        "metric": "62 % geringere TCO",
+        "body": [
+          "Treasury hatte 14 fragile Punkt-zu-Punkt-Schnittstellen zwischen SAP und Counterparty-Risk. Der Großteil der Team-Kapazität floss in deren Aufrechterhaltung.",
+          "Wir haben eine BTP-Erweiterungsschicht mit SAP Integration Suite, Event Mesh und CAP-Services entworfen. Eigene Fiori-Apps haben vier Alt-Frontends abgelöst.",
+          "Die Total Cost of Ownership der Plattform sank in den ersten 12 Monaten um 62 %. Die mittlere Zeit bis zur Behebung von Integrationsstörungen fiel von 4 Stunden auf unter 20 Minuten."
+        ]
+      },
+      "fiori-rollout-healthcare": {
+        "industry": "Healthcare",
+        "headline": "Fiori-Rollout für Pharma-Qualitätsbetrieb",
+        "summary": "Eigene Fiori-Apps für Chargenfreigabe und Abweichungsbearbeitung, GxP-validiert, für einen der zehn größten Pharma-Hersteller.",
+        "metric": "3,5x schnellere Chargenfreigabe",
+        "body": [
+          "Die Qualitätssicherung lief auf SAP-GUI-Transaktionen und Papier. Die Durchlaufzeiten der Chargenfreigabe entwickelten sich in die falsche Richtung.",
+          "Wir haben Fiori-Elements- und Freestyle-Apps gebaut, gestützt auf CDS-Views und OData-Services. Die Deployment-Pipeline auf SAP BTP war GxP-validiert.",
+          "Die Durchlaufzeit der Chargenfreigabe verbesserte sich um den Faktor 3,5, mit vollständiger Audit-Nachvollziehbarkeit und Anbindung an SAP QM und EWM."
+        ]
+      }
+    }
+  },
+  "careers": {
+    "hero": {
+      "eyebrow": "Karriere",
+      "title": "Bauen Sie, was zählt.",
+      "subtitle": "Wir suchen SAP-Profis, die die Arbeit machen wollen, nicht die Folien. S/4HANA, ABAP, Fiori, Architektur: sprechen Sie mit uns.",
+      "hireNote": "Wir stellen ein, wenn Projekte unterschrieben sind. Jede Stelle unten gehört zu einem aktiven oder unmittelbar bevorstehenden Auftrag."
+    },
+    "benefits": {
+      "eyebrow": "Warum Growth Link",
+      "title": "Was Sie bei uns bekommen.",
+      "subtitle": "Kein Marketing-Schaum, keine Pyramidenbesetzung. Sie arbeiten an echten SAP-Projekten mit erfahrenen Kollegen, und Ihre Fähigkeiten wachsen mit der Arbeit.",
+      "items": {
+        "real": {
+          "title": "Echte Projektarbeit",
+          "body": "S/4HANA-Migrationen, BTP-Erweiterungen, Fiori-Apps. Sie konfigurieren Systeme und schreiben Code, statt Statusfolien zu pflegen."
+        },
+        "cert": {
+          "title": "Zertifizierungen unterstützt",
+          "body": "Wir übernehmen SAP-Zertifizierungen und geben Ihnen Lernzeit. Bleiben Sie aktuell auf S/4HANA 2023, BTP und Fiori."
+        },
+        "peers": {
+          "title": "Kollegen auf Senior-Niveau",
+          "body": "Sie arbeiten mit Architekten und Modulleitungen mit 10 bis 20 Jahren SAP. Mentoring gehört zur Arbeit."
+        }
+      }
+    },
+    "openings": {
+      "eyebrow": "Offene Stellen",
+      "title": "Aktuelle Vakanzen.",
+      "subtitle": "Jede Stelle gehört zu Auftragsarbeit, die unterschrieben ist oder unmittelbar bevorsteht."
+    },
+    "apply": "Bewerben",
+    "requirementsLabel": "Wesentliche Anforderungen",
+    "noRole": {
+      "title": "Ihre Rolle ist nicht dabei?",
+      "subtitle": "Wir sprechen jederzeit gern mit starken SAP-Profis. Senden Sie Ihren Lebenslauf und ein paar Sätze zu Modulen und Projekten.",
+      "button": "Lebenslauf senden"
+    },
+    "modal": {
+      "applyFor": "Bewerbung für",
+      "fullName": "Vollständiger Name",
+      "email": "E-Mail",
+      "phone": "Telefon",
+      "linkedin": "LinkedIn-URL",
+      "noticePeriod": "Kündigungsfrist",
+      "selectPlaceholder": "Bitte wählen…",
+      "noticeImmediate": "Sofort",
+      "notice15": "15 Tage",
+      "notice30": "30 Tage",
+      "notice60": "60 Tage",
+      "notice90": "90 Tage",
+      "resume": "Lebenslauf (PDF, max. 5 MB)",
+      "coverNote": "Anschreiben",
+      "cancel": "Abbrechen",
+      "submit": "Bewerbung absenden",
+      "submitting": "Wird gesendet…",
+      "closeAria": "Bewerbungsformular schließen",
+      "successToast": "Bewerbung eingegangen. Wir melden uns.",
+      "errorToast": "Übermittlung fehlgeschlagen. Bitte erneut versuchen.",
+      "errors": {
+        "fullName": "Vollständiger Name erforderlich",
+        "email": "Gültige E-Mail erforderlich",
+        "phone": "Gültige Telefonnummer erforderlich",
+        "linkedin": "Bitte gültige LinkedIn-URL angeben",
+        "noticePeriod": "Bitte Kündigungsfrist wählen",
+        "coverNote": "Bitte ein kurzes Anschreiben hinzufügen (mind. 20 Zeichen)",
+        "resumeRequired": "Lebenslauf als PDF erforderlich",
+        "resumePdf": "Nur PDF",
+        "resumeSize": "Maximal 5 MB"
+      }
+    },
+    "roles": {
+      "ficoConsultant": {
+        "title": "Senior SAP S/4HANA Functional Consultant (FI/CO)",
+        "type": "Vollzeit. Remote oder hybrid.",
+        "location": "Remote",
+        "description": "Sie leiten Blueprint-Workshops und übernehmen die Konfiguration in S/4HANA-Finance-Projekten. Verantwortung für FI/CO vom Kontenplan und den Profitcenter-Hierarchien bis zur Anlagenbuchhaltung und zum Monatsabschluss.",
+        "requirements": [
+          "6+ years of hands-on SAP FI/CO configuration experience",
+          "At least 2 full-cycle S/4HANA Finance implementations",
+          "Experience with SAP Activate methodology (Explore through Deploy)",
+          "Strong knowledge of New GL, ACDOCA universal journal, and group reporting",
+          "SAP S/4HANA Finance certification preferred"
+        ]
+      },
+      "abapDev": {
+        "title": "SAP ABAP / Fiori Developer",
+        "type": "Vollzeit. Remote oder hybrid.",
+        "location": "Remote",
+        "description": "Sie entwickeln eigene Fiori-Apps, CDS-Views, OData-Services und ABAP-Erweiterungen auf S/4HANA. Zusammen mit den Functional Consultants übersetzen Sie Anforderungen in sauberen, wartbaren Code.",
+        "requirements": [
+          "4+ years of ABAP development including ABAP on HANA (CDS, AMDP)",
+          "Hands-on experience with SAP Fiori Elements, SAPUI5, and Freestyle apps",
+          "Proficiency in OData service creation and RAP (RESTful ABAP Programming)",
+          "Familiarity with SAP BTP, Cloud Foundry, and CI/CD pipelines for SAP",
+          "Experience with SAP Gateway and integration via RFC/BAPI/IDoc"
+        ]
+      },
+      "mmSdConsultant": {
+        "title": "SAP MM/SD Functional Consultant",
+        "type": "Vollzeit. Vor Ort (Chennai) oder hybrid.",
+        "location": "Chennai, IN",
+        "description": "Sie konfigurieren und optimieren Beschaffung (MM) und Order-to-Cash (SD) auf S/4HANA. Sie führen Fit-to-Standard-Workshops, betreuen die Datenmigration und unterstützen Integrationstests und Cutover.",
+        "requirements": [
+          "5+ years of SAP MM and/or SD module experience",
+          "At least 1 S/4HANA implementation or conversion (brownfield/greenfield)",
+          "Strong understanding of SAP S/4HANA Sourcing & Procurement or Sales",
+          "Experience with output management (Adobe Forms / BRF+)",
+          "Working knowledge of SAP Integration Suite or PI/PO middleware"
+        ]
+      },
+      "architect": {
+        "title": "SAP Solution Architect",
+        "type": "Vollzeit. Remote.",
+        "location": "Remote",
+        "description": "Sie verantworten die Lösungsarchitektur komplexer SAP-Transformationsprogramme. Sie besitzen den technischen Blueprint, leiten Architecture Review Boards und halten Geschäftsdesign und S/4HANA-Landschaft im Einklang.",
+        "requirements": [
+          "10+ years in SAP with at least 3 as a solution/enterprise architect",
+          "Deep cross-module knowledge (minimum 3 of: FI/CO, MM, SD, PP, EWM, TM)",
+          "Proven experience leading S/4HANA greenfield or selective data transition programs",
+          "Expertise in SAP Integration Suite, Event Mesh, and BTP architecture patterns",
+          "Strong stakeholder management. Comfortable presenting to C-level sponsors"
+        ]
+      }
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "Kontakt",
+      "title": "Beginnen wir das Gespräch.",
+      "subtitle": "Erzählen Sie uns von Ihrem SAP-Vorhaben. Ein Senior Partner liest Ihre Nachricht und antwortet innerhalb von 24 Stunden."
+    },
+    "directComm": {
+      "title": "Direkt mit einem Partner sprechen.",
+      "body": "Jede Anfrage geht direkt an einen Senior Partner. Sie bekommen eine echte Antwort, keinen automatisierten Funnel."
+    },
+    "callUs": "Anrufen",
+    "emailUs": "E-Mail senden",
+    "office": "Büro",
+    "sendMessage": "Nachricht senden"
+  },
+  "contactForm": {
+    "fullName": "Vollständiger Name",
+    "phone": "Telefonnummer",
+    "email": "E-Mail-Adresse",
+    "subject": "Betreff",
+    "message": "Nachricht",
+    "submit": "Anfrage senden",
+    "submitting": "Wird gesendet…",
+    "successToast": "Nachricht erhalten. Wir antworten innerhalb von 24 Stunden.",
+    "errorToast": "Etwas ist schiefgelaufen. Bitte erneut versuchen.",
+    "errors": {
+      "name": "Bitte geben Sie Ihren vollständigen Namen ein",
+      "phone": "Bitte gültige Telefonnummer eingeben",
+      "email": "Bitte gültige E-Mail eingeben",
+      "subject": "Betreff erforderlich",
+      "message": "Bitte schreiben Sie ein paar Sätze"
+    }
+  },
+  "legal": {
+    "eyebrow": "Rechtliches",
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "sections": {
+        "data": {
+          "h": "Datenerhebung",
+          "p": "Wir erheben, was Sie über unsere Formulare übermitteln (Name, E-Mail, Telefon, Nachricht). Bei Bewerbungen verarbeiten wir zusätzlich den Lebenslauf und die Unterlagen, die Sie hochladen."
+        },
+        "cookies": {
+          "h": "Cookies",
+          "p": "Wir setzen wenige First-Party-Cookies für Sitzungen und essenzielle Analyse ein. Wir verwenden keine seitenübergreifenden Tracking-Cookies."
+        },
+        "thirdParties": {
+          "h": "Dritte",
+          "p": "Wir geben übermittelte Daten an geprüfte Infrastruktur-Anbieter weiter (E-Mail-Versand, Dateispeicher), ausschließlich zum Betrieb unserer Leistungen. Wir verkaufen keine personenbezogenen Daten."
+        },
+        "contact": {
+          "h": "Kontakt",
+          "p": "Bei Datenschutzfragen oder Löschanfragen schreiben Sie an contact@growthlinktech.com."
+        },
+        "law": {
+          "h": "Anwendbares Recht",
+          "p": "Es gilt indisches Recht. Gerichtsstand ist Chennai, Tamil Nadu."
+        }
+      }
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "sections": {
+        "data": {
+          "h": "Datenerhebung",
+          "p": "Mit der Nutzung dieser Seite oder einer Beauftragung stimmen Sie zu, dass wir die über unsere Formulare übermittelten Daten ausschließlich zur Beantwortung Ihrer Anfrage und zur Leistungserbringung verarbeiten."
+        },
+        "cookies": {
+          "h": "Cookies",
+          "p": "Mit der weiteren Nutzung dieser Seite stimmen Sie essenziellen First-Party-Cookies zu, die für den Betrieb der Seite erforderlich sind."
+        },
+        "thirdParties": {
+          "h": "Dritte",
+          "p": "Wir setzen geprüfte Subprozessoren für Hosting, E-Mail und Analyse ein. Diese sind durch geeignete Datenschutzvereinbarungen gebunden."
+        },
+        "contact": {
+          "h": "Kontakt",
+          "p": "Fragen zu diesen Bedingungen richten Sie bitte an contact@growthlinktech.com."
+        },
+        "law": {
+          "h": "Anwendbares Recht",
+          "p": "Es gilt indisches Recht. Ausschließlicher Gerichtsstand ist Chennai, Tamil Nadu."
+        }
+      }
+    }
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Seite nicht gefunden.",
+    "body": "Diese Seite wurde verschoben oder existierte nie. Versuchen Sie einen der Links unten."
+  }
+}

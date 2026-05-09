@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@theme {
+  /* Fonts (CSS variables come from next/font in layout.js) */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: var(--font-fraunces), Georgia, "Times New Roman", serif;
+
+  /* Brand — muted, enterprise-grade slate-blue */
+  --color-brand-50: #f5f7fa;
+  --color-brand-100: #e4e9f2;
+  --color-brand-200: #c7d1e0;
+  --color-brand-300: #9babc4;
+  --color-brand-400: #6d82a3;
+  --color-brand-500: #4a5f82;
+  --color-brand-600: #384a68;
+  --color-brand-700: #2b3a52;
+  --color-brand-800: #1e2a3d;
+  --color-brand-900: #141c2b;
+
+  /* Accent — warm, used sparingly */
+  --color-accent-400: #d4a574;
+  --color-accent-500: #b8895a;
+
+  /* Surfaces */
+  --color-surface: #fafafa;
+  --color-surface-raised: #ffffff;
+  --color-surface-sunken: #f3f4f6;
+  --color-surface-dark: #0f1521;
+
+  /* Ink */
+  --color-ink-900: #0f1521;
+  --color-ink-700: #374151;
+  --color-ink-500: #6b7280;
+  --color-ink-300: #d1d5db;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-ink-900);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+::selection {
+  background-color: var(--color-brand-700);
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-brand-500);
+  outline-offset: 2px;
+}
+
+@media (pointer: coarse) {
+  a, button {
+    min-height: 44px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  [data-animate] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Safety net: if JS fails or framer-motion never hydrates, the
+   element stays at its initial styles (opacity:0). Force visible. */
+.no-js [data-animate] {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* Skip-to-content link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--color-brand-700);
+  color: #fff;
+  padding: 0.75rem 1rem;
+  z-index: 100;
+  font-weight: 500;
+  border-radius: 4px;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  outline: 2px solid var(--color-accent-400);
+  outline-offset: 2px;
+}
+
+/* Subtle grid background utility for hero */
+.bg-grid-soft {
+  background-image:
+    linear-gradient(to right, rgba(43, 58, 82, 0.18) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(43, 58, 82, 0.18) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Site container */
+.container {
+  width: min(100% - 2rem, 1180px);
+  max-width: 1180px;
+}
+@media (min-width: 768px) {
+  .container { width: min(100% - 3rem, 1180px); }
+}
